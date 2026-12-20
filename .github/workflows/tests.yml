@@ -26,6 +26,7 @@ jobs:
           xcodebuild test -project Pratica.xcodeproj -scheme Pratica -destination "id=$UDID" \
             CODE_SIGNING_ALLOWED=NO > build.log 2>&1
           status=$?
-          grep -E "error:|warning:|Test Case .*(passed|failed)|Executed|\*\* (BUILD|TEST)" build.log | grep -v "Test Case .*passed" | tail -n 150
-          grep -cE "Test Case .*passed" build.log
+          grep -iE "error:|warning: [^M]|test case .*failed|executed|\*\* (BUILD|TEST)" build.log | tail -n 150
+          echo "test cases passed: $(grep -ciE "test case .*passed" build.log)"
+          grep -iE "test case .*passed" build.log | sed -E "s/.*-\[//; s/\].*//" | sort -u
           exit $status

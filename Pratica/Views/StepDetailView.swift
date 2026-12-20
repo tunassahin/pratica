@@ -81,7 +81,7 @@ struct StepDetailView: View {
             .padding()
         }
         .background(Color(.systemGroupedBackground))
-        .navigationTitle(step.title)
+        .navigationTitle("")
         .navigationBarTitleDisplayMode(.inline)
         .safeAreaInset(edge: .bottom) { doneBar(progress) }
         .onAppear { note = progress.note }
