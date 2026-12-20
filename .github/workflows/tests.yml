@@ -1,0 +1,31 @@
+name: tests
+
+on: [push, pull_request]
+
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: pytest -q
+
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcodebuild -version
+      - name: Pick an iPhone simulator
+        run: echo "UDID=$(python3 scripts/pick_simulator.py)" >> "$GITHUB_ENV"
+      - name: Build and test
+        run: |
+          set +e
+          xcodebuild test -project Pratica.xcodeproj -scheme Pratica -destination "id=$UDID" \
+            CODE_SIGNING_ALLOWED=NO > build.log 2>&1
+          status=$?
+          grep -E "error:|warning:|Test Case .*(passed|failed)|Executed|\*\* (BUILD|TEST)" build.log | grep -v "Test Case .*passed" | tail -n 150
+          grep -cE "Test Case .*passed" build.log
+          exit $status

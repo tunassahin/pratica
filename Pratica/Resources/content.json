@@ -1,0 +1,344 @@
+{
+  "version": "2026.12.20",
+  "checked": "2026-12-20",
+  "phases": [
+    {"id": "before", "title": "Before you leave", "blurb": "University place, visa and health cover, from home."},
+    {"id": "arrival", "title": "Your first 8 working days", "blurb": "The permit request has a legal deadline. Start here."},
+    {"id": "settle", "title": "Your first months", "blurb": "Fingerprints, residence and health care."},
+    {"id": "during", "title": "While you study", "blurb": "What your study permit allows, and what renewal needs from you."},
+    {"id": "renewal", "title": "Renewing your permit", "blurb": "Every year, before the card expires."},
+    {"id": "after", "title": "After graduation", "blurb": "Staying to look for work, or switching to a work permit."}
+  ],
+  "steps": [
+    {
+      "id": "universitaly",
+      "phase": "before",
+      "title": "Pre-enrol on Universitaly",
+      "summary": "Your university validates a pre-enrolment on the Universitaly portal. Without it you can't apply for a study visa.",
+      "how": [
+        "Get the admission or eligibility letter from your university first. The letter doesn't replace pre-enrolment.",
+        "Create a profile on Universitaly and send the pre-enrolment for the same university and degree programme you were admitted to. You can't enrol later at a different one.",
+        "Wait for the university to validate it. You get an email from the portal when it does."
+      ],
+      "documents": ["Passport", "Admission or eligibility letter", "Documents your university asks for (diploma, transcripts, language certificate)"],
+      "costs": [],
+      "where": "Online, on the Universitaly portal.",
+      "deadline": {"rule": "none", "note": "Each university sets its own deadline. For 2026/2027 many set 30 September 2026, and some earlier. Check your admission call."},
+      "conditions": ["notArrived"],
+      "sources": [
+        {"title": "Universitaly: international students", "url": "https://www.universitaly.it/studenti-stranieri"},
+        {"title": "University of Pisa: pre-enrolment on Universitaly", "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/pre-registration-on-universitaly/"}
+      ]
+    },
+    {
+      "id": "visa",
+      "phase": "before",
+      "title": "Apply for a type D study visa",
+      "summary": "Once the pre-enrolment is validated, the Italian embassy or consulate in your country can issue a long-stay study visa.",
+      "how": [
+        "Only validated pre-enrolments can go on to a visa application. Book the appointment the consulate gives you.",
+        "Bring what the consulate lists: usually proof of accommodation, money for your stay and health insurance.",
+        "A university place doesn't guarantee a visa; the consulate decides."
+      ],
+      "documents": ["Passport", "Validated Universitaly pre-enrolment", "Proof of accommodation", "Proof of financial means or scholarship", "Health insurance valid in Italy"],
+      "costs": [],
+      "where": "The Italian embassy or consulate for where you live.",
+      "deadline": {"rule": "none", "note": "For 2026/2027 visa applications closed on 30 November 2026. For 2027/2028 the ministry's circular sets 31 October 2027."},
+      "conditions": ["notArrived"],
+      "sources": [
+        {"title": "Embassy of Italy in Islamabad: procedures for 2026/2027", "url": "https://ambislamabad.esteri.it/en/news/dall_ambasciata/2026/05/new-procedures-for-enrolment-in-higher-education-courses-in-italy-for-international-students-academic-year-2026-2027-documentary-requirements-and-opening-of-applications/"},
+        {"title": "University of Ferrara: ministry circular 2026-2027 (deadlines)", "url": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf"}
+      ]
+    },
+    {
+      "id": "insurance",
+      "phase": "before",
+      "title": "Arrange health cover for your arrival",
+      "summary": "The permit request needs health cover from day one: a private policy valid in Italy, or later the national health service (SSN).",
+      "how": [
+        "SSN registration needs a registered residence, which you can only do after you arrive. So most students travel with a private policy that covers Italy.",
+        "Keep a copy of the policy for the permit kit.",
+        "Later you can choose to keep the private policy or register with the SSN (see 'Health care: SSN or private policy')."
+      ],
+      "documents": ["Health insurance policy valid in Italy (copy for the kit)"],
+      "costs": [],
+      "where": "An insurer of your choice.",
+      "deadline": {"rule": "none", "note": "Needed before you send the permit kit."},
+      "conditions": ["notArrived"],
+      "sources": [
+        {"title": "University of Pisa: permit for students (documents)", "url": "https://www.unipi.it/ateneo/rapporti-internazionali/info-e-servizi-di-accoglienza/ingresso-e-soggiorno-cittadini-extra-ue/permesso-per-studio/"}
+      ]
+    },
+    {
+      "id": "hospitality",
+      "phase": "arrival",
+      "title": "Your host reports your stay (48 hours)",
+      "summary": "Whoever gives you a place to live, a landlord or a friend, must notify the police in writing within 48 hours. The permit kit asks for this declaration.",
+      "how": [
+        "Ask your landlord or host to file the 'comunicazione di ospitalità' within 48 hours of you moving in, and to give you a copy.",
+        "Hotels and other accommodation businesses report guests themselves.",
+        "If you move, the new host has to file it again."
+      ],
+      "documents": ["Copy of the comunicazione di ospitalità", "Copy of your rental contract", "Copy of your host's ID document"],
+      "costs": [],
+      "where": "Your host files it with the local police (Questura or Commissariato, or the Comune where there is no police office).",
+      "deadline": {"rule": "arrivalDays", "days": 2, "note": "48 hours after you move in."},
+      "conditions": ["arrived", "privateHousing"],
+      "sources": [
+        {"title": "Polizia di Stato: hosting non-EU citizens", "url": "https://poliziadistato.it/articolo/pdf/125a93e344e6c73863395263"},
+        {"title": "Polizia di Stato: documents for the permit kit (study)", "url": "https://questure.poliziadistato.it/statics/29/documenti-da-inserire-nel-kit-postale-per-le-principali-tipologie-di-permesso-di-soggiorno.pdf"}
+      ]
+    },
+    {
+      "id": "codice-fiscale",
+      "phase": "arrival",
+      "title": "Get your codice fiscale",
+      "summary": "Italy's tax code identifies you everywhere: rent, phone contracts, university, health care. It is free.",
+      "how": [
+        "Non-EU citizens are usually given one by the Questura when they apply for the permit, or by the Sportello Unico per l'Immigrazione.",
+        "If you need it earlier, ask any Agenzia delle Entrate office with form AA4/8 and your passport.",
+        "Only a code issued by the Agenzia delle Entrate is valid. Online calculators don't count."
+      ],
+      "documents": ["Passport", "Form AA4/8 (if you request it at the Agenzia delle Entrate)"],
+      "costs": [],
+      "where": "Questura, or any Agenzia delle Entrate office.",
+      "deadline": {"rule": "none", "note": "As early as you can; the permit kit and most contracts ask for it."},
+      "conditions": ["arrived"],
+      "sources": [
+        {"title": "Agenzia delle Entrate: codice fiscale for citizens (brochure)", "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/233505/BrochureCF_Cittadini.pdf/a92a77e5-0427-ef5f-541a-3f07cdceb2a5"},
+        {"title": "Consulate of Italy in Córdoba: codice fiscale for foreigners", "url": "https://conscordoba.esteri.it/wp-content/uploads/2026/02/Codice-fiscale.pdf"}
+      ]
+    },
+    {
+      "id": "permit-request",
+      "phase": "arrival",
+      "title": "Request your residence permit (permesso di soggiorno)",
+      "summary": "Within 8 working days of arriving, send the permit kit from a post office with a 'Sportello Amico' desk.",
+      "how": [
+        "Pick up the kit at a post office with a 'Sportello Amico' desk. Some universities hand it out at their international office.",
+        "Fill it in, stick the €16 revenue stamp on form 1, and pay the postal slip for the electronic card.",
+        "Send the open kit with copies of your documents at the post office desk. You get receipts with a username and password: keep them. They prove you applied, and you need them to check the status online.",
+        "The receipt also gives the date of your appointment at the Questura for fingerprints."
+      ],
+      "documents": ["Kit filled in, with the €16 revenue stamp", "Copy of every page of your passport, including the visa", "Proof of enrolment or pre-enrolment", "Health insurance policy", "Proof of financial means or scholarship", "Comunicazione di ospitalità and rental contract", "Codice fiscale, if you have it", "Receipt of the postal slip"],
+      "costs": [
+        {"label": "Revenue stamp (marca da bollo)", "amount": 16.00},
+        {"label": "Post office sending fee", "amount": 30.00},
+        {"label": "Postal slip, permit up to 1 year", "amount": 70.46},
+        {"label": "Postal slip instead, permit over 1 and up to 2 years", "amount": 80.46, "optional": true}
+      ],
+      "where": "Post office with a 'Sportello Amico' desk.",
+      "deadline": {"rule": "arrivalWorkingDays", "days": 8, "note": "8 working days from your arrival in Italy. The app counts Monday to Saturday and skips national holidays, which gives the earliest reading; go sooner if you can."},
+      "conditions": ["arrived"],
+      "sources": [
+        {"title": "Poste Italiane: residence permits", "url": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno"},
+        {"title": "University of Pisa: permit for students (documents and costs)", "url": "https://www.unipi.it/ateneo/rapporti-internazionali/info-e-servizi-di-accoglienza/ingresso-e-soggiorno-cittadini-extra-ue/permesso-per-studio/"},
+        {"title": "Questura: release and renewal for students (fees)", "url": "https://questure.poliziadistato.it/statics/49/12-_-rilascio_rinnovo_conversione_studenti_ricercatori_tirocinanti_maggio_2024.pdf?lang=it"},
+        {"title": "Politecnico di Torino: permits and requirements", "url": "https://www.polito.it/didattica/studenti-internazionali/informazioni-pratiche/permessi-e-requisiti-di-soggiorno"}
+      ]
+    },
+    {
+      "id": "enrolment",
+      "phase": "arrival",
+      "title": "Complete enrolment at your university",
+      "summary": "The visa lets you in; the university still has to enrol you. Its international office checks your documents and visa.",
+      "how": [
+        "Book or go to your university's international office soon after arriving.",
+        "Bring the originals of everything you uploaded to Universitaly, plus your visa.",
+        "Ask for an enrolment certificate: the permit kit and many offices ask for one."
+      ],
+      "documents": ["Passport with visa", "Original diploma and transcripts", "Documents your university lists"],
+      "costs": [],
+      "where": "Your university's international or admissions office.",
+      "deadline": {"rule": "none", "note": "Your university sets it."},
+      "conditions": ["arrived"],
+      "sources": [
+        {"title": "University of Pisa: pre-enrolment and visa", "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/pre-registration-on-universitaly/"}
+      ]
+    },
+    {
+      "id": "fingerprints",
+      "phase": "settle",
+      "title": "Fingerprints at the Questura, then collect your card",
+      "summary": "On the date printed on your postal receipt, the Questura takes your fingerprints. Your card is ready weeks later.",
+      "how": [
+        "Go on the date and at the time on your receipt, with originals and the receipts.",
+        "After the appointment, check the status online with the code on your receipt. When the card is ready, the site tells you where to collect it.",
+        "Until then, the postal receipt with your passport shows that you applied."
+      ],
+      "documents": ["Passport", "Postal receipts", "Originals of the documents you sent", "Passport photos, if your Questura asks"],
+      "costs": [],
+      "where": "The Questura's immigration office (Ufficio Immigrazione).",
+      "deadline": {"rule": "none", "note": "The date is on your postal receipt."},
+      "conditions": ["arrived", "done:permit-request"],
+      "sources": [
+        {"title": "Polizia di Stato: check your permit online", "url": "https://questure.poliziadistato.it/stranieri/"},
+        {"title": "Poste Italiane: residence permits (status after fingerprints)", "url": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno"},
+        {"title": "University of Udine: residence rights for non-EU students (2026)", "url": "https://www.uniud.it/it/international-area/studenti-mobilita-ingresso/procedure-studenti-in-mobilita-in-ingresso/durante-il-soggiorno/diritto-soggiorno-studenti-extraue/@@download/file/Diritto%20di%20soggiorno%20in%20Italia%20-%20studenti%20non%20UE%20(2026).pdf"}
+      ]
+    },
+    {
+      "id": "residence",
+      "phase": "settle",
+      "title": "Register your residence (residenza)",
+      "summary": "Registering at the Comune's registry office (anagrafe) makes you a resident. You need it to join the SSN and to get an Italian ID card.",
+      "how": [
+        "The law gives 20 days from when you start living at an address to declare it.",
+        "Book the anagrafe of the Comune where you live and bring your passport and permit. Many Comuni also accept the postal receipt while the first permit is pending; ask yours.",
+        "The municipal police may visit to check that you live there."
+      ],
+      "documents": ["Passport", "Residence permit, or the postal receipt of the request", "Rental contract", "Codice fiscale"],
+      "costs": [],
+      "where": "The registry office (Ufficio Anagrafe) of your Comune.",
+      "deadline": {"rule": "arrivalDays", "days": 20, "note": "20 days from when you start living at the address. The app counts from your arrival date."},
+      "conditions": ["arrived"],
+      "sources": [
+        {"title": "DPR 223/1989, registry regulation (Prefettura)", "url": "https://prefettura.interno.gov.it/sites/default/files/2024-01/D.P.R.%2030-05-1989%2C%20n.223_0.pdf"},
+        {"title": "Example Comune information sheet (20 days, documents)", "url": "https://www.comune.cassanospinola.al.it/it-it/download/residenza-scheda-informativa-pdf-63288-122-376-baf6f34818db917e32335639d198185b"}
+      ]
+    },
+    {
+      "id": "health",
+      "phase": "settle",
+      "title": "Health care: SSN or private policy",
+      "summary": "Students can join the national health service (SSN) voluntarily for a flat yearly fee of at least €700, or keep a private policy.",
+      "how": [
+        "SSN registration needs a registered residence. With it you choose a family doctor (medico di base).",
+        "The fee is a flat yearly amount and isn't split by month, so ask your local health office (ASL) how long the year runs before you pay late in it.",
+        "A private policy valid in Italy also meets the permit's requirement. Compare what each covers."
+      ],
+      "documents": ["Residence permit or postal receipt", "Codice fiscale", "Proof of enrolment", "Proof of residence", "Payment receipt"],
+      "costs": [{"label": "SSN voluntary registration, students (minimum, per year)", "amount": 700.00}],
+      "where": "Your local health office (ASL).",
+      "deadline": {"rule": "none", "note": "Before your private cover runs out."},
+      "conditions": ["arrived", "health=ssn|undecided"],
+      "sources": [
+        {"title": "University of Bologna: health care for international students", "url": "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/salute-e-assistenza/assistenza-sanitaria-e-cure-mediche-a-bologna-cesena-forli-ravenna-e-rimini/assistenza-sanitaria-per-gli-studenti-internazionali"},
+        {"title": "Quotidiano Sanità: SSN fees in the 2024 budget law", "url": "https://www.quotidianosanita.it/governo-e-parlamento/articolo.php?articolo_id=117575"}
+      ]
+    },
+    {
+      "id": "work-rules",
+      "phase": "during",
+      "title": "Working with a study permit",
+      "summary": "You may work as an employee up to 20 hours a week and 1,040 hours a year. The weekly limit can't be averaged out.",
+      "how": [
+        "The 20 hours apply to every single week. A contract that goes over 20 in summer is not allowed, even if the yearly total stays under 1,040 hours.",
+        "More hours need a work permit; see 'Switching to a work permit'."
+      ],
+      "documents": [],
+      "costs": [],
+      "where": "",
+      "deadline": {"rule": "none", "note": ""},
+      "conditions": [],
+      "sources": [
+        {"title": "INPS: permits for study and training", "url": "https://www.inps.it/docallegati/Informazioni/lavoratorimigranti/Lavorare%20in%20Italia/Lavoratore%20extracomunitario/Permessi%20di%20soggiorno/Documents/Pds_per_motivi_di_studio_e_formazione.pdf"},
+        {"title": "Ispettorato Nazionale del Lavoro: note of 24 May 2022", "url": "https://portist-int.ispettorato.gov.it/files/2023/01/INL-DCGiuridica-nota-24052022-permesso-soggiorno-per-studio-e-attivita-lavorativa.pdf"}
+      ]
+    },
+    {
+      "id": "exams",
+      "phase": "during",
+      "title": "Pass the exams your renewal needs",
+      "summary": "A study permit is renewed only if you passed at least 1 exam in your first year and at least 2 in each later year.",
+      "how": [
+        "Plan your exam sessions with this in mind; the renewal kit asks for a certificate of the exams you passed.",
+        "Serious, documented health reasons or force majeure can allow renewal with fewer exams.",
+        "Renewals can't go beyond the legal length of your course by more than three years."
+      ],
+      "documents": ["Certificate of exams passed (from your university's student portal)"],
+      "costs": [],
+      "where": "",
+      "deadline": {"rule": "permitExpiryMinus", "days": 60, "note": "Have the exams on record before you apply for renewal."},
+      "conditions": ["arrived", "hasPermitExpiry"],
+      "sources": [
+        {"title": "University of Padua: renewing the permit", "url": "https://www.unipd.it/rinnovare-permesso-soggiorno-studenti"},
+        {"title": "DPR 394/1999, art. 46 (Presidenza del Consiglio)", "url": "https://presidenza.governo.it/USRI/ufficio_studi/normativa/D.P.R.%2031%20agosto%201999,%20n.%20394.pdf"}
+      ]
+    },
+    {
+      "id": "renew",
+      "phase": "renewal",
+      "title": "Send the renewal kit",
+      "summary": "Apply at the post office about two months before your permit expires. The receipt keeps your stay legal while you wait.",
+      "how": [
+        "Use the same postal kit as the first time. The costs are the same too.",
+        "Add the certificate of exams passed, your enrolment for the new year, health cover for the year and your residence certificate.",
+        "Keep the original postal receipt. If the card expires before the new one is ready, the receipt shows your stay is regular."
+      ],
+      "documents": ["Kit filled in, with the €16 revenue stamp", "Copy of passport and current permit", "Certificate of exams passed", "Enrolment certificate for the new year", "Health insurance or SSN receipt for the year", "Residence certificate", "Proof of financial means", "Receipt of the postal slip"],
+      "costs": [
+        {"label": "Revenue stamp (marca da bollo)", "amount": 16.00},
+        {"label": "Post office sending fee", "amount": 30.00},
+        {"label": "Postal slip, permit up to 1 year", "amount": 70.46},
+        {"label": "Postal slip instead, permit over 1 and up to 2 years", "amount": 80.46, "optional": true}
+      ],
+      "where": "Post office with a 'Sportello Amico' desk.",
+      "deadline": {"rule": "permitExpiryMinus", "days": 60, "note": "Universities advise applying at least two months before the expiry date on your card."},
+      "conditions": ["arrived", "hasPermitExpiry"],
+      "sources": [
+        {"title": "Sapienza University of Rome: permit for study", "url": "https://www.uniroma1.it/it/pagina/permesso-di-soggiorno-motivi-di-studio"},
+        {"title": "Questura: release and renewal for students (documents and fees)", "url": "https://questure.poliziadistato.it/statics/49/12-_-rilascio_rinnovo_conversione_studenti_ricercatori_tirocinanti_maggio_2024.pdf?lang=it"},
+        {"title": "University of Pisa: renewal costs", "url": "https://www.unipi.it/ateneo/rapporti-internazionali/info-e-servizi-di-accoglienza/ingresso-e-soggiorno-cittadini-extra-ue/permesso-per-studio/"}
+      ]
+    },
+    {
+      "id": "residence-update",
+      "phase": "renewal",
+      "title": "Update your residence after renewal",
+      "summary": "Registered foreign residents must renew their declaration of habitual residence within 60 days of renewing the permit.",
+      "how": [
+        "Take the new permit to your Comune's registry office.",
+        "You stay registered while the renewal is in progress."
+      ],
+      "documents": ["New residence permit", "Passport"],
+      "costs": [],
+      "where": "The registry office (Ufficio Anagrafe) of your Comune.",
+      "deadline": {"rule": "afterDone", "step": "renew", "days": 60, "note": "Within 60 days of the renewal. The app counts from the day you marked the renewal done; change it once you have the new card."},
+      "conditions": ["arrived", "done:residence", "done:renew"],
+      "sources": [
+        {"title": "DPR 223/1989, art. 7 (Prefettura)", "url": "https://prefettura.interno.gov.it/sites/default/files/2024-01/D.P.R.%2030-05-1989%2C%20n.223_0.pdf"}
+      ]
+    },
+    {
+      "id": "job-search",
+      "phase": "after",
+      "title": "Stay to look for work or start a business",
+      "summary": "After a bachelor's, master's, PhD or university master in Italy, you can ask for a permit of 9 to 12 months to look for work or start a business.",
+      "how": [
+        "Apply when your study permit is about to expire, after graduating. Don't let it lapse first.",
+        "The application goes through the postal kit. Ask your university's international office which documents your Questura wants.",
+        "With a job offer you can then convert it into a work permit."
+      ],
+      "documents": ["Degree certificate", "Current study permit", "Passport", "Health cover"],
+      "costs": [],
+      "where": "Post office (kit) and Questura.",
+      "deadline": {"rule": "permitExpiry", "note": "Before your study permit expires."},
+      "conditions": ["arrived", "hasPermitExpiry", "degreeCourse"],
+      "sources": [
+        {"title": "Politecnico di Milano: permit while awaiting employment", "url": "https://www.polimi.it/en/international-prospective-students/life/living-in-italy/residence-permit/residence-permit-while-awaiting-employment/"},
+        {"title": "Testo Unico Immigrazione, art. 39-bis.1 (Ministero degli Esteri)", "url": "https://www.esteri.it/wp-content/uploads/2025/12/286_1998.pdf"}
+      ]
+    },
+    {
+      "id": "convert",
+      "phase": "after",
+      "title": "Switching to a work permit",
+      "summary": "With a job offer, a study permit can be converted into a work permit. Graduates of Italian degrees don't need a quota place.",
+      "how": [
+        "Apply before your study permit expires.",
+        "For employment, the request goes online to the Sportello Unico per l'Immigrazione; then you send a postal kit for the new permit.",
+        "Self-employment follows a different route; ask the Sportello Unico."
+      ],
+      "documents": ["Job offer or contract", "Degree certificate", "Current permit", "Passport"],
+      "costs": [],
+      "where": "Sportello Unico per l'Immigrazione (Prefettura), then the post office.",
+      "deadline": {"rule": "permitExpiry", "note": "Before your study permit expires."},
+      "conditions": ["arrived", "hasPermitExpiry"],
+      "sources": [
+        {"title": "University of Padua: converting the permit", "url": "https://www.unipd.it/chiedere-conversione-permesso-soggiorno"},
+        {"title": "Assolombarda: study permit conversions", "url": "https://www.assolombarda.it/servizi/lavoro-e-previdenza/progetto-stranieri/sezioni/permesso-per-motivi-di-studio/conversioni"}
+      ]
+    }
+  ]
+}
