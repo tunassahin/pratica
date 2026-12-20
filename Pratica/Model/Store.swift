@@ -37,7 +37,7 @@ final class AppStore {
         loading = false
     }
 
-    static var defaultFileURL: URL? {
+    nonisolated static var defaultFileURL: URL? {
         guard let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first else {
             return nil
         }
