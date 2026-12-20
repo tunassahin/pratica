@@ -8,7 +8,7 @@ Copy each field as it is. Character limits are App Store Connect's own.
 |---|---|
 | Name (max 30) | `Pratica: Students in Italy` |
 | Subtitle (max 30) | `Permit, codice fiscale, SSN` |
-| Bundle ID | `com.tunasahin.pratica` |
+| Bundle ID | `com.tunasahin.pratica.ios` |
 | SKU | `pratica-ios-1` |
 | Primary language | English (U.S.) |
 | Primary category | Education |

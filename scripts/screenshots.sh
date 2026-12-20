@@ -14,7 +14,7 @@ mkdir -p shots
 shoot() {   # screen, file name, appearance
   xcrun simctl ui "$UDID" appearance "$3"
   SIMCTL_CHILD_PRATICA_DEMO=1 SIMCTL_CHILD_PRATICA_SCREEN="$1" \
-    xcrun simctl launch --terminate-running-process "$UDID" com.tunasahin.pratica > /dev/null
+    xcrun simctl launch --terminate-running-process "$UDID" com.tunasahin.pratica.ios > /dev/null
   sleep 5
   xcrun simctl io "$UDID" screenshot "shots/$2.png" > /dev/null
   echo "shots/$2.png"
