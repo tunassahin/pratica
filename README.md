@@ -1,4 +1,4 @@
-# Pratica — Italian paperwork for international students
+# Pratica: Italian paperwork for international students
 
 ![tests](https://github.com/tunassahin/pratica/actions/workflows/tests.yml/badge.svg)
 
@@ -12,9 +12,9 @@ An iPhone app that puts the paperwork of studying in Italy in order for non-EU s
 
 ## What's in it
 
-**The guide** ([`Pratica/Resources/content.json`](Pratica/Resources/content.json)): 16 steps in 6 phases, from Universitaly pre-enrolment and the study visa to the residence permit, codice fiscale, residence, health care, the exams a renewal needs, renewal, and the permits after graduation. Every step lists how it works, the documents to bring, the costs, where to go, and the official or university pages it is based on, with the date they were checked (20 December 2026).
+The guide ([`Pratica/Resources/content.json`](Pratica/Resources/content.json)): 16 steps in 6 phases, from Universitaly pre-enrolment and the study visa to the residence permit, codice fiscale, residence, health care, the exams a renewal needs, renewal, and the permits after graduation. Every step lists how it works, the documents to bring, the costs, where to go, and the official or university pages it is based on, with the date they were checked (20 December 2026).
 
-**The deadline engine** ([`Pratica/Model/Engine.swift`](Pratica/Model/Engine.swift)): which steps apply (arrived or not, private flat or student residence, SSN or private cover, permit card or not, degree course or not) and when each is due:
+The deadline engine ([`Pratica/Model/Engine.swift`](Pratica/Model/Engine.swift)): which steps apply (arrived or not, private flat or student residence, SSN or private cover, permit card or not, degree course or not) and when each is due:
 
 | Rule | Example |
 |---|---|
@@ -25,7 +25,7 @@ An iPhone app that puts the paperwork of studying in Italy in order for non-EU s
 
 Dates are whole days stored as days since 1970-01-01 and computed with integer arithmetic only, so a deadline never moves with the time zone.
 
-**The app** (SwiftUI, iOS 17+): onboarding questions, the plan with the next deadline on top, a page per step with a document checklist, cost total, sources and notes, the profile, and local reminders a week before, the day before and on the day. Data is one JSON file in the app's sandbox with complete file protection.
+The app (SwiftUI, iOS 17+): onboarding questions, the plan with the next deadline on top, a page per step with a document checklist, cost total, sources and notes, the profile, and local reminders a week before, the day before and on the day. Data is one JSON file in the app's sandbox with complete file protection.
 
 ## Verification
 
